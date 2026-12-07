@@ -20,7 +20,7 @@
   ],
   "devDependencies": {
     "@semantic-release/changelog": "^7.0.0",
-    "cz-conventional-changelog": "^5.0.0",
+    "cz-conventional-changelog": "^6.0.0",
     "jsdoc": "^4.0.0",
     "json": "^11.0.0",
     "semantic-release": "^26.0.0"
